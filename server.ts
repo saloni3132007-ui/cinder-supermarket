@@ -1,4 +1,5 @@
-import express from "express";
+// Ayush — x402 Payment Integration
+// Real AVAX payments on Avalanche Fujiimport express from "express";
 import { paymentMiddleware, Resource } from "x402-express";
 import dotenv from "dotenv";
 import { ethers } from "ethers";
