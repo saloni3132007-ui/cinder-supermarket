@@ -1,4 +1,6 @@
-import fs from "fs";
+// Saloni — AI Agent Logic
+// Expiry analysis and discount reports
+// import fs from "fs";
 import path from "path";
 
 // ─── Types ────────────────────────────────────────────────────────────────────
