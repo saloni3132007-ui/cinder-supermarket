@@ -1,5 +1,5 @@
 import express from "express";
-import { paymentMiddleware, Resource } from "x402-express";
+import { paymentMiddleware } from "x402-express";
 import dotenv from "dotenv";
 import { ethers } from "ethers";
 import {
@@ -7,7 +7,7 @@ import {
   analyzeExpiry,
   generateDiscountReport,
   generateStockSummary,
-} from "./agent";
+} from "./agent.ts";
 
 dotenv.config();
 
@@ -16,7 +16,7 @@ app.use(express.json());
 
 const PORT = process.env.PORT || 3000;
 const PAYMENT_RECEIVER = process.env.PAYMENT_RECEIVER as `0x${string}`;
-const FACILITATOR_URL = process.env.FACILITATOR_URL as Resource;
+const FACILITATOR_URL = process.env.FACILITATOR_URL as string;
 const CONTRACT_ADDRESS = process.env.CONTRACT_ADDRESS || "";
 const FUJI_RPC = process.env.FUJI_RPC || "https://api.avax-test.network/ext/bc/C/rpc";
 
